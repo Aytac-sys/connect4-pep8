@@ -1,34 +1,27 @@
-# Connect 4 (Python + web UI)
+# Connect 4 – PEP 8 Refactoring
 
-## Run the game
+## Project description
 
-1. Open this folder in a terminal.
-2. Run `python server.py`.
-3. Open `http://localhost:8000` in a browser.
+This project contains two versions of the Connect 4 game:
 
-On Windows, `Oyunu_Ac.bat` can start the server and open the browser.
+- `connect4_original.py` – the original version.
+- `connect4.py` – the refactored PEP 8-compliant version.
 
-## Run the tests
+## How to run
 
-Run `python -m unittest test_game.py -v`. The test suite checks the
-board rules, bot moves, horizontal and vertical wins, and a full-board draw.
+Make sure Python is installed.
 
-## Main files
+Open the project folder in a terminal and run:
 
-- `connect4.py` contains the refactored game rules and bot algorithms.
-- `connect4_original.py` is the unchanged original game logic.
-- `server.py` serves the web interface and uses `connect4.py`.
-- `index.html` contains the original web interface.
-- `test_game.py` contains the regression tests.
-- `lint_before.txt` and `lint_after.txt` contain the available style-audit
-  results.
-- `REFLECTION.md` explains the main refactoring decisions.
+```bash
+python connect4.py
+```
 
-## Important functions
+## Lint reports
 
-- `new_board()` creates the board.
-- `drop()` places a piece in the lowest available cell.
-- `check_win()` checks the four winning directions.
-- `medium_move()` checks immediate wins and blocks.
-- `minimax()` searches future moves.
-- `hard_move()` selects the best move and reports search statistics.
+- `lint_before.txt` – original code lint report.
+- `lint_after.txt` – refactored code lint report.
+
+## Reflection
+
+See `REFLECTION.md` for the reflection on the refactoring process.
